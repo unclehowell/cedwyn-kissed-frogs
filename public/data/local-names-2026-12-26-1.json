@@ -1,0 +1,36 @@
+[
+  {
+    "id": "KF-164",
+    "slug": "kf-164-grest-mouse-farm-ocr-variant",
+    "title": "Grest Mouse Farm — OCR garble of Great House Farm, 1916 strayed-ewes notice",
+    "date": "23 September 1916 record",
+    "place": "Llandough-juxta-Penarth",
+    "source": "CE-2026-0437; South Wales Daily News, 23 September 1916, p. 2, art. 010 (British Newspaper Archive search-result OCR as served)",
+    "why": "OCR-only quarantine variant of Great House Farm: a search-result OCR garble, not a separate place; the page image was not opened.",
+    "people": "John Williams of Great House Farm, Llandough (owner's identification); OCR form '4Jotn Willings'.",
+    "context": "Strayed-ewes notice in the classified column: '… Ewes … to paint on shoulder — 4Jotn Willings, Grest Mouse Farm, |landough.' The owner identified the notice as John Williams of Great House Farm, Llandough, on 26 December 2026. Archive OCR only; the page image is paywalled and not seen. The same article carries a strayed black dog notice.",
+    "limits": "Not a separate place or a canonical name: held only so that a search for the OCR wording finds the notice. Proves no title, tenure or acreage.",
+    "sources": [
+      "CE-2026-0437 (record rev 2, 26 December 2026); research note cedwyn/research/2026-12-26-bna-landough-pp373-444.md.",
+      "South Wales Daily News, 23 September 1916, p. 2, art. 010; British Newspaper Archive public search-result OCR, read 26 December 2026."
+    ],
+    "related": ["KF-165"]
+  },
+  {
+    "id": "KF-165",
+    "slug": "kf-165-john-willings-ocr-variant",
+    "title": "John Willings — OCR garble of John Williams, 1916 strayed-ewes notice",
+    "date": "23 September 1916 record",
+    "place": "Llandough-juxta-Penarth",
+    "source": "CE-2026-0437; South Wales Daily News, 23 September 1916, p. 2, art. 010 (British Newspaper Archive search-result OCR as served)",
+    "why": "OCR-only quarantine variant of the name Williams: a search-result OCR garble, not a separate person; the page image was not opened.",
+    "people": "John Willings (OCR form, as served '4Jotn Willings'); John Williams of Great House Farm, Llandough (owner's identification).",
+    "context": "Strayed-ewes notice naming the sender as '4Jotn Willings, Grest Mouse Farm, |landough'. The owner identified the notice as John Williams of Great House Farm, Llandough, on 26 December 2026. Archive OCR only; the page image is paywalled and not seen.",
+    "limits": "Not a separate person or a form the newspaper is shown to have printed: held only so that a search for the OCR wording finds the notice. Proves no title, tenure or acreage.",
+    "sources": [
+      "CE-2026-0437 (record rev 2, 26 December 2026); research note cedwyn/research/2026-12-26-bna-landough-pp373-444.md.",
+      "South Wales Daily News, 23 September 1916, p. 2, art. 010; British Newspaper Archive public search-result OCR, read 26 December 2026."
+    ],
+    "related": ["KF-164"]
+  }
+]
